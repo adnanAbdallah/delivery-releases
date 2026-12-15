@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.2.2** (call or WhatsApp from every phone button)
+**Latest version: 1.3.0** (chat with text and voice messages)
 
-[**⬇ Download Orderat 1.2.2 (50.0 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.2_12_15_26.apk)
+[**⬇ Download Orderat 1.3.0 (52.0 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.3.0_12_15_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -40,11 +40,28 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.3.0 (chat and voice) | 15 Dec 2026 | [orderat_1.3.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.3.0_12_15_26.apk) | 7.0 and newer | 52.0 MB |
 | 1.2.2 (call or WhatsApp) | 15 Dec 2026 | [orderat_1.2.2_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.2_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.2.1 (calls fixed) | 15 Dec 2026 | [orderat_1.2.1_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.1_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.3.0 (15 Dec 2026)
+
+**What's new**
+
+- **Chat between sellers and drivers**, with **text and voice messages**:
+  - **Sellers:** tap **Chat** on an order once a driver has taken it.
+  - **Drivers:** tap the market's name on an order, then **Open chat**. One conversation per market, covering all your
+    orders from it, with an "Order #…" line where each order's messages start.
+- **Voice messages:** tap the microphone, speak (up to 2 minutes), then tap send, or the bin to cancel. Tap play to
+  listen. The first time, the app asks to use the microphone. Tap **Allow**.
+- **Unread counts** show on the Chat buttons, and new messages appear straight away.
+- **Drivers get a notification** for each message sent to them, even with the app closed.
+- A chat takes new messages while its order is under way, and stays readable afterwards.
+
+Everything else is the same as 1.2.2. It installs over earlier versions as an update.
 
 ### 1.2.2 (15 Dec 2026)
 
@@ -116,7 +133,7 @@ The first version of the app, with the core order flow. It signs in with Google.
 
 **Not in this version yet** (available on the website)
 
-- Chat and voice messages
+- Chat and voice messages (added in 1.3.0)
 - Notifications for sellers and the admin when the app is closed (drivers have them from 1.2.0)
 - Uploading a profile photo or a market photo
 - The Activity tab, and the admin's detail pages for each driver and seller

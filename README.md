@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.1.0** (sign in with your phone number)
+**Latest version: 1.2.0** (phone sign-in, and notifications for drivers)
 
-[**⬇ Download Orderat 1.1.0 (49.7 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk)
+[**⬇ Download Orderat 1.2.0 (50.0 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -21,6 +21,7 @@ You can also use Orderat in your phone's browser with nothing to install, includ
 3. Tap **Install**, then open the app.
 4. Choose **Seller** or **Driver**, type your name and phone number, then tap **Continue**. Your role is set the first
    time you sign in.
+5. Drivers: when the app asks to send notifications, tap **Allow**, so you hear about new orders.
 
 If the phone shows "Unsafe app blocked" or asks to scan the app, tap **Install anyway**. This happens with apps that
 aren't installed from the Play Store.
@@ -31,6 +32,7 @@ aren't installed from the Play Store.
 ٢. افتح الملف بعد التحميل. إذا طلب الهاتف ذلك، اسمح بتثبيت التطبيقات من هذا المصدر.
 ٣. اضغط **Install** ثم افتح التطبيق.
 ٤. اختر **Seller** (بائع) أو **Driver** (سائق)، واكتب اسمك ورقم هاتفك، ثم اضغط **Continue**. يتم تحديد دورك عند أول تسجيل دخول.
+٥. للسائقين: عندما يطلب التطبيق إرسال الإشعارات، اضغط **Allow** لتصلك الطلبات الجديدة.
 
 ## Releases
 
@@ -38,8 +40,22 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.2.0 (15 Dec 2026)
+
+**What's new**
+
+- **Notifications for drivers:** a phone notification with sound for each **new delivery request**, and when something
+  changes on your orders, even when the app is closed or the screen is off. Tap it to open the app.
+- The first time a driver signs in, the app asks to send notifications. Tap **Allow**.
+- While it listens, a quiet **"Waiting for new orders"** notification stays in the notification bar. It goes away when you
+  sign out.
+- If you miss notifications, open your phone's settings for Orderat and set battery use to **Unrestricted**.
+
+Everything else is the same as 1.1.0. It installs over earlier versions as an update.
 
 ### 1.1.0 (15 Dec 2026)
 
@@ -78,6 +94,6 @@ The first version of the app, with the core order flow. It signs in with Google.
 **Not in this version yet** (available on the website)
 
 - Chat and voice messages
-- Notifications when the app is closed
+- Notifications for sellers and the admin when the app is closed (drivers have them from 1.2.0)
 - Uploading a profile photo or a market photo
 - The Activity tab, and the admin's detail pages for each driver and seller

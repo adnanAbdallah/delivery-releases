@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.0.0**
+**Latest version: 1.1.0** (sign in with your phone number)
 
-[**⬇ Download Orderat 1.0.0 (49.7 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk)
+[**⬇ Download Orderat 1.1.0 (49.7 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -19,7 +19,8 @@ You can also use Orderat in your phone's browser with nothing to install, includ
 1. Tap the download link above. If Chrome warns that the file can harm your device, tap **Download anyway**.
 2. Open the downloaded file. If your phone asks, allow installing apps from this source.
 3. Tap **Install**, then open the app.
-4. Choose **Seller** or **Driver**, then tap **Continue with Google**. Your role is set the first time you sign in.
+4. Choose **Seller** or **Driver**, type your name and phone number, then tap **Continue**. Your role is set the first
+   time you sign in.
 
 If the phone shows "Unsafe app blocked" or asks to scan the app, tap **Install anyway**. This happens with apps that
 aren't installed from the Play Store.
@@ -29,7 +30,7 @@ aren't installed from the Play Store.
 ١. اضغط على رابط التحميل أعلاه. إذا ظهر تحذير من Chrome، اضغط **Download anyway**.
 ٢. افتح الملف بعد التحميل. إذا طلب الهاتف ذلك، اسمح بتثبيت التطبيقات من هذا المصدر.
 ٣. اضغط **Install** ثم افتح التطبيق.
-٤. اختر **Seller** (بائع) أو **Driver** (سائق) ثم اضغط **Continue with Google**. يتم تحديد دورك عند أول تسجيل دخول.
+٤. اختر **Seller** (بائع) أو **Driver** (سائق)، واكتب اسمك ورقم هاتفك، ثم اضغط **Continue**. يتم تحديد دورك عند أول تسجيل دخول.
 
 ## Releases
 
@@ -37,12 +38,12 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
-| 1.1.0 (trial, phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
+| 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
 
-### 1.1.0 (15 Dec 2026), trial
+### 1.1.0 (15 Dec 2026)
 
-A trial version for people **without a Google account**: it signs in with a **phone number only**.
+For people **without a Google account**: it signs in with a **phone number only**.
 
 **What's new**
 
@@ -53,12 +54,9 @@ A trial version for people **without a Google account**: it signs in with a **ph
 
 **Everything else** is the same as in 1.0.0 below. It installs over 1.0.0 as an update.
 
-> Phone sign-in only works once it's switched on on the server. Until then, the app says "Phone sign-in isn't switched
-> on on the server yet". Use 1.0.0 meanwhile.
-
 ### 1.0.0 (14 Dec 2026)
 
-The first version of the app, with the core order flow.
+The first version of the app, with the core order flow. It signs in with Google.
 
 **What's in it**
 

@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.2.1** (phone sign-in, notifications for drivers, and calls with the country code)
+**Latest version: 1.2.2** (call or WhatsApp from every phone button)
 
-[**⬇ Download Orderat 1.2.1 (50.0 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.1_12_15_26.apk)
+[**⬇ Download Orderat 1.2.2 (50.0 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.2_12_15_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -40,10 +40,23 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.2.2 (call or WhatsApp) | 15 Dec 2026 | [orderat_1.2.2_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.2_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.2.1 (calls fixed) | 15 Dec 2026 | [orderat_1.2.1_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.1_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.2.2 (15 Dec 2026)
+
+**What's new**
+
+- **Call or WhatsApp:** tapping a phone button now asks how to reach the person:
+  - **Phone call** opens the phone's dialler with the number, country code included.
+  - **WhatsApp** opens the WhatsApp chat with that number. Tap WhatsApp's call button there to call (WhatsApp doesn't
+    let other apps start the call directly).
+- Works for calling the market, the client and the driver, **Call market** on the market page, and the admin's lists.
+
+Everything else is the same as 1.2.1. It installs over earlier versions as an update.
 
 ### 1.2.1 (15 Dec 2026)
 

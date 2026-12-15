@@ -37,7 +37,24 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.1.0 (trial, phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.1.0 (15 Dec 2026), trial
+
+A trial version for people **without a Google account**: it signs in with a **phone number only**.
+
+**What's new**
+
+- **Sign in with your phone number:** choose **Seller** or **Driver**, type your name and phone number (Lebanon +961
+  by default), and tap **Continue**. The first time creates your account with that role; use the same number to open it
+  again.
+- No Google account needed. There's no code by SMS yet.
+
+**Everything else** is the same as in 1.0.0 below. It installs over 1.0.0 as an update.
+
+> Phone sign-in only works once it's switched on on the server. Until then, the app says "Phone sign-in isn't switched
+> on on the server yet". Use 1.0.0 meanwhile.
 
 ### 1.0.0 (14 Dec 2026)
 

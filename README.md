@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.4.0** (several photos for each market)
+**Latest version: 1.4.1** (a map of each market)
 
-[**⬇ Download Orderat 1.4.0 (52.5 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.0_12_19_26.apk)
+[**⬇ Download Orderat 1.4.1 (53.1 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.1_12_19_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -40,6 +40,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.4.1 (market map) | 19 Dec 2026 | [orderat_1.4.1_12_19_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.1_12_19_26.apk) | 7.0 and newer | 53.1 MB |
 | 1.4.0 (market photos) | 19 Dec 2026 | [orderat_1.4.0_12_19_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.0_12_19_26.apk) | 7.0 and newer | 52.5 MB |
 | 1.3.0 (chat and voice) | 15 Dec 2026 | [orderat_1.3.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.3.0_12_15_26.apk) | 7.0 and newer | 52.0 MB |
 | 1.2.2 (call or WhatsApp) | 15 Dec 2026 | [orderat_1.2.2_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.2_12_15_26.apk) | 7.0 and newer | 50.0 MB |
@@ -47,6 +48,15 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.4.1 (19 Dec 2026)
+
+**What's new**
+
+- **A map of the market:** the market's page now shows its location on a map at the bottom. Tap the map to open
+  Google Maps and start navigating.
+
+Everything else is the same as 1.4.0. It installs over earlier versions as an update.
 
 ### 1.4.0 (19 Dec 2026)
 

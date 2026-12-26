@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.6.0** (the app offers updates by itself)
+**Latest version: 1.7.0** (follow the driver on a map)
 
-[**⬇ Download Orderat 1.6.0 (55.9 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.6.0_12_26_26.apk)
+[**⬇ Download Orderat 1.7.0 (57.3 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.7.0_12_26_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -40,6 +40,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.7.0 (driver on a map) | 26 Dec 2026 | [orderat_1.7.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.7.0_12_26_26.apk) | 7.0 and newer | 57.3 MB |
 | 1.6.0 (in-app updates) | 26 Dec 2026 | [orderat_1.6.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.6.0_12_26_26.apk) | 7.0 and newer | 55.9 MB |
 | 1.5.0 (Arabic, admin pages) | 26 Dec 2026 | [orderat_1.5.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.5.0_12_26_26.apk) | 7.0 and newer | 55.5 MB |
 | 1.4.1 (market map) | 19 Dec 2026 | [orderat_1.4.1_12_19_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.1_12_19_26.apk) | 7.0 and newer | 53.1 MB |
@@ -50,6 +51,21 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.7.0 (26 Dec 2026)
+
+**What's new**
+
+- **Sellers: follow your driver on a map.** Once a driver accepts your order, tap **Track driver on the map** on it to
+  see where they are, updated about every 15 seconds, until they deliver. Tap the green button to call them.
+- **Drivers: your location is shared during a delivery only.** The first time, the app asks for your location: tap
+  **While using the app**. While you have a delivery, a **Sharing your location** notification shows, and it keeps
+  working when you switch to Google Maps. It stops as soon as you deliver. If your location is off, tap **Turn on
+  location** on your home screen.
+- Only the seller of that order and the admin can see your location, and it isn't kept after the delivery.
+
+Everything else is the same as 1.6.0. If you have 1.6.0, the app will offer this update by itself once the admin
+chooses it.
 
 ### 1.6.0 (26 Dec 2026)
 

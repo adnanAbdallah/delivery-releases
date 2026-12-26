@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.4.1** (a map of each market)
+**Latest version: 1.5.0** (Arabic and English, and the admin's driver and seller pages)
 
-[**⬇ Download Orderat 1.4.1 (53.1 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.1_12_19_26.apk)
+[**⬇ Download Orderat 1.5.0 (55.5 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.5.0_12_26_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -40,6 +40,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.5.0 (Arabic, admin pages) | 26 Dec 2026 | [orderat_1.5.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.5.0_12_26_26.apk) | 7.0 and newer | 55.5 MB |
 | 1.4.1 (market map) | 19 Dec 2026 | [orderat_1.4.1_12_19_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.1_12_19_26.apk) | 7.0 and newer | 53.1 MB |
 | 1.4.0 (market photos) | 19 Dec 2026 | [orderat_1.4.0_12_19_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.0_12_19_26.apk) | 7.0 and newer | 52.5 MB |
 | 1.3.0 (chat and voice) | 15 Dec 2026 | [orderat_1.3.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.3.0_12_15_26.apk) | 7.0 and newer | 52.0 MB |
@@ -48,6 +49,25 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.5.0 (26 Dec 2026)
+
+**What's new**
+
+- **Arabic and English:** the whole app, including notifications, is in both languages. Arabic reads right to left.
+  - The app starts in your phone's language. To change it, tap **English** or **العربية** on the sign-in screen, or
+    under **Account > Language**. Your choice is remembered.
+  - Phone numbers, prices and dates keep the same digits (0-9) in both languages.
+- **For the admin, a page for each driver and seller:** tap anyone in the Drivers or Sellers list to see:
+  - **Needs attention:** warnings in red or amber, such as commission unpaid for over a week, an order cancelled
+    after pickup, an order accepted but not picked up, or an order waiting a long time for a driver.
+  - **Money:** what the driver owes the platform, or what the platform owes the seller, and for how many days. Tap
+    **Record payment** after a Whish Money payment.
+  - **Activity** with a bar for each of the last 8 weeks, **reliability** or **order quality**, **speed** compared with
+    all drivers, **earnings** or **sales and clients**, the payments, and every order with filters.
+  - **Suspend account** or **Reactivate account** at the bottom.
+
+Everything else is the same as 1.4.1. It installs over earlier versions as an update.
 
 ### 1.4.1 (19 Dec 2026)
 
@@ -159,4 +179,4 @@ The first version of the app, with the core order flow. It signs in with Google.
 - Chat and voice messages (added in 1.3.0)
 - Notifications for sellers and the admin when the app is closed (drivers have them from 1.2.0)
 - Uploading a profile photo or a market photo
-- The Activity tab, and the admin's detail pages for each driver and seller
+- The Activity tab, and the admin's detail pages for each driver and seller (added in 1.5.0)

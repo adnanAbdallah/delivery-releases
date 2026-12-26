@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.5.0** (Arabic and English, and the admin's driver and seller pages)
+**Latest version: 1.6.0** (the app offers updates by itself)
 
-[**⬇ Download Orderat 1.5.0 (55.5 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.5.0_12_26_26.apk)
+[**⬇ Download Orderat 1.6.0 (55.9 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.6.0_12_26_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -40,6 +40,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.6.0 (in-app updates) | 26 Dec 2026 | [orderat_1.6.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.6.0_12_26_26.apk) | 7.0 and newer | 55.9 MB |
 | 1.5.0 (Arabic, admin pages) | 26 Dec 2026 | [orderat_1.5.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.5.0_12_26_26.apk) | 7.0 and newer | 55.5 MB |
 | 1.4.1 (market map) | 19 Dec 2026 | [orderat_1.4.1_12_19_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.1_12_19_26.apk) | 7.0 and newer | 53.1 MB |
 | 1.4.0 (market photos) | 19 Dec 2026 | [orderat_1.4.0_12_19_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.4.0_12_19_26.apk) | 7.0 and newer | 52.5 MB |
@@ -49,6 +50,22 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.6.0 (26 Dec 2026)
+
+**What's new**
+
+- **Updates inside the app:** from this version, when a new version is ready, the app asks you to update when you
+  open it. Tap **Update**, wait for the download, open the downloaded file and tap **Update** (or **Install**). You
+  stay signed in. **Later** asks again the next time you open the app.
+  - Sometimes an update is required: then the app shows only the update screen until you install it.
+- **For the admin:** a new **App version** tab lists the published versions. Choose the one users should get, switch
+  on **Require the update** if old versions must stop working, and tap **Offer version**.
+
+**Install this version once by hand** (download link above). Versions before 1.6.0 can't ask to update; from 1.6.0 on,
+the app tells you.
+
+Everything else is the same as 1.5.0. It installs over earlier versions as an update.
 
 ### 1.5.0 (26 Dec 2026)
 

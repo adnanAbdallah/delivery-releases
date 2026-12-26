@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.7.1** (follow the driver on a map)
+**Latest version: 1.8.0** (the driver's trail on the map)
 
-[**⬇ Download Orderat 1.7.1 (57.3 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.7.1_12_26_26.apk)
+[**⬇ Download Orderat 1.8.0 (57.4 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.0_12_26_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -40,6 +40,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.8.0 (driver's trail) | 26 Dec 2026 | [orderat_1.8.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.0_12_26_26.apk) | 7.0 and newer | 57.4 MB |
 | 1.7.1 (live updates fixed) | 26 Dec 2026 | [orderat_1.7.1_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.7.1_12_26_26.apk) | 7.0 and newer | 57.3 MB |
 | 1.7.0 (driver on a map) | 26 Dec 2026 | [orderat_1.7.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.7.0_12_26_26.apk) | 7.0 and newer | 57.3 MB |
 | 1.6.0 (in-app updates) | 26 Dec 2026 | [orderat_1.6.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.6.0_12_26_26.apk) | 7.0 and newer | 55.9 MB |
@@ -52,6 +53,16 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.8.0 (26 Dec 2026)
+
+**What's new**
+
+- **The driver's trail:** on the tracking map, a blue line shows the way your driver has come since accepting the
+  order, even if you open the map halfway through.
+- **Drivers:** your location is sent every 20 seconds during a delivery. Your trail is deleted as soon as you deliver.
+
+Everything else is the same as 1.7.1. It installs over earlier versions as an update.
 
 ### 1.7.1 (26 Dec 2026)
 

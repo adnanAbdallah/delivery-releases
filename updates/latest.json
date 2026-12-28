@@ -1,21 +1,64 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "apks": {
     "arm64-v8a": {
-      "file": "orderat_2.2.0_arm64-v8a.apk",
-      "size": 22024537,
-      "sha256": "34f4030e5bf4609e4c2d388f2d87c733a5a5bbdfd480b860035d6fee3f921b7a"
+      "file": "orderat_2.2.1_arm64-v8a.apk",
+      "size": 22024533,
+      "sha256": "5ef280c8218bb3280e007bc350d5e38213641b2d7d1d8eb535ce90387a7241db"
     },
     "armeabi-v7a": {
-      "file": "orderat_2.2.0_armeabi-v7a.apk",
-      "size": 20123997,
-      "sha256": "158fe47724f25bd2371c5cfad1a546a824ebdd5d56dfce23d145b28e33e0a078"
+      "file": "orderat_2.2.1_armeabi-v7a.apk",
+      "size": 20156761,
+      "sha256": "c83555f3d07586c6f4c4946316f24582e0454d288568f2d6ccaba2969277c4a6"
     },
     "x86_64": {
-      "file": "orderat_2.2.0_x86_64.apk",
-      "size": 23408699,
-      "sha256": "b757dd3f4fc1583d521fd2f0f3bc9cc3c06ac95e06c5d92825a83d41ced5e5aa"
+      "file": "orderat_2.2.1_x86_64.apk",
+      "size": 23408695,
+      "sha256": "550adf3e252920f6254a33ad45cd3c33d72c2e059e6d518a689f8fa8b0b8f551"
     }
   },
-  "patches": []
+  "patches": [
+    {
+      "from": "34f4030e5bf4609e4c2d388f2d87c733a5a5bbdfd480b860035d6fee3f921b7a",
+      "abi": "arm64-v8a",
+      "file": "orderat_2.2.1_arm64-v8a_from_34f4030e5bf4.zst",
+      "size": 1257120,
+      "sha256": "f270ce0ab2ac5f2b1ee615543633e9c9289cc98a29d67ad105e21bc4f5be10c0"
+    },
+    {
+      "from": "98048250c343345fff254660b1c7a108d3fede3f8156d9ea8a241b7f6db38d93",
+      "abi": "arm64-v8a",
+      "file": "orderat_2.2.1_arm64-v8a_from_98048250c343.zst",
+      "size": 7506024,
+      "sha256": "1c2ec876f19ce742894f0f4637e1812c720a0d2744ea9a085ace5b518ed24204"
+    },
+    {
+      "from": "158fe47724f25bd2371c5cfad1a546a824ebdd5d56dfce23d145b28e33e0a078",
+      "abi": "armeabi-v7a",
+      "file": "orderat_2.2.1_armeabi-v7a_from_158fe47724f2.zst",
+      "size": 1314069,
+      "sha256": "c23eba340a358376bb8b1cb2a21763bb4bef6b9678e76b2602e2927534b5ca17"
+    },
+    {
+      "from": "98048250c343345fff254660b1c7a108d3fede3f8156d9ea8a241b7f6db38d93",
+      "abi": "armeabi-v7a",
+      "file": "orderat_2.2.1_armeabi-v7a_from_98048250c343.zst",
+      "size": 3187762,
+      "sha256": "ddc032cd10d71b92b5069679dd415547b702bd5ed9839e87feb9d6cdb80214d4"
+    },
+    {
+      "from": "b757dd3f4fc1583d521fd2f0f3bc9cc3c06ac95e06c5d92825a83d41ced5e5aa",
+      "abi": "x86_64",
+      "file": "orderat_2.2.1_x86_64_from_b757dd3f4fc1.zst",
+      "size": 1237799,
+      "sha256": "d4aae81f79b2989ae1b178030931c278188974f9b4277f7671613a2ba90f499a"
+    },
+    {
+      "from": "98048250c343345fff254660b1c7a108d3fede3f8156d9ea8a241b7f6db38d93",
+      "abi": "x86_64",
+      "file": "orderat_2.2.1_x86_64_from_98048250c343.zst",
+      "size": 2598853,
+      "sha256": "02bcd0f8b46ab37d9ae243b84df8b587b47907231dc10be6da3abdf669767f46"
+    }
+  ]
 }

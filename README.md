@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 2.2.0** (smaller updates inside the app)
+**Latest version: 2.2.1** (smaller updates inside the app)
 
-[**⬇ Download Orderat 2.2.0 (57.9 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.0_12_28_26.apk)
+[**⬇ Download Orderat 2.2.1 (58.0 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.1_12_28_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -41,6 +41,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 2.2.1 (version on Account) | 28 Dec 2026 | [orderat_2.2.1_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.1_12_28_26.apk) | 7.0 and newer | 58.0 MB |
 | 2.2.0 (smaller in-app updates) | 28 Dec 2026 | [orderat_2.2.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.0_12_28_26.apk) | 7.0 and newer | 57.9 MB |
 | 2.1.0 (admin can delete accounts) | 28 Dec 2026 | [orderat_2.1.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.1.0_12_28_26.apk) | 7.0 and newer | 57.4 MB |
 | 2.0.0 (phone and password accounts) | 28 Dec 2026 | [orderat_2.0.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.0.0_12_28_26.apk) | 7.0 and newer | 57.4 MB |
@@ -59,6 +60,15 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 2.2.1 (28 Dec 2026)
+
+**What's new**
+
+- The bottom of **Account** shows the app's version and how it last updated: only a small patch, or the whole app,
+  and how many MB.
+
+From 2.2.0 this update downloads inside the app, usually about 1 MB. Everything else is the same as 2.2.0.
 
 ### 2.2.0 (28 Dec 2026)
 

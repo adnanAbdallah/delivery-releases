@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.8.1** (the driver's trail on the map)
+**Latest version: 1.8.2** (updates are required automatically)
 
-[**⬇ Download Orderat 1.8.1 (57.4 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.1_12_28_26.apk)
+[**⬇ Download Orderat 1.8.2 (57.3 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.2_12_28_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -40,6 +40,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 1.8.2 (required updates) | 28 Dec 2026 | [orderat_1.8.2_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.2_12_28_26.apk) | 7.0 and newer | 57.3 MB |
 | 1.8.1 (no changes) | 28 Dec 2026 | [orderat_1.8.1_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.1_12_28_26.apk) | 7.0 and newer | 57.4 MB |
 | 1.8.0 (driver's trail) | 26 Dec 2026 | [orderat_1.8.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.0_12_26_26.apk) | 7.0 and newer | 57.4 MB |
 | 1.7.1 (live updates fixed) | 26 Dec 2026 | [orderat_1.7.1_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.7.1_12_26_26.apk) | 7.0 and newer | 57.3 MB |
@@ -54,6 +55,16 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 1.8.2 (28 Dec 2026)
+
+**What's new**
+
+- **Always up to date:** when a new version is published, older apps show an update screen until you install it. Tap
+  **Update**, open the downloaded file and tap **Update** (or **Install**). You stay signed in.
+- The app checks when you open it and whenever you come back to it.
+
+Everything else is the same as 1.8.1. It installs over earlier versions as an update.
 
 ### 1.8.1 (28 Dec 2026)
 

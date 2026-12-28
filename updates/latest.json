@@ -1,106 +1,148 @@
 {
-  "version": "2.2.2",
+  "version": "2.2.3",
   "apks": {
     "arm64-v8a": {
-      "file": "orderat_2.2.2_arm64-v8a.apk",
+      "file": "orderat_2.2.3_arm64-v8a.apk",
       "size": 22024537,
-      "sha256": "0b1aef226fe78a62720d187064164c2ee56e8d93f723a175de5a9c7b5ae26042"
+      "sha256": "2bb74adeb89741f31e15cc15d780f4a9934ac154a918ce12b40bb7da2f3f097e"
     },
     "armeabi-v7a": {
-      "file": "orderat_2.2.2_armeabi-v7a.apk",
+      "file": "orderat_2.2.3_armeabi-v7a.apk",
       "size": 20156765,
-      "sha256": "0e193351ffc10918165c19bc43eb7674f5647bc53c4b0e16b3ddb71bccdc71cd"
+      "sha256": "e3e6be8394c68b7bd55c6f6af725e2e41bb7325028cc5b58ba83ac9e00e47865"
     },
     "x86_64": {
-      "file": "orderat_2.2.2_x86_64.apk",
+      "file": "orderat_2.2.3_x86_64.apk",
       "size": 23408699,
-      "sha256": "38bbf6589b92f28024986e2115dfc65169cd383599e7569a313cccd2344e5e92"
+      "sha256": "83b27e8fc647090cbde95510396b4a79c948846a6720b06a8481044ce1ea5d90"
     }
   },
   "patches": [
     {
+      "from": "0b1aef226fe78a62720d187064164c2ee56e8d93f723a175de5a9c7b5ae26042",
+      "abi": "arm64-v8a",
+      "file": "orderat_2.2.3_arm64-v8a_from_0b1aef226fe7.zst",
+      "size": 536880,
+      "sha256": "4b2898e8ef6dda6d74be3f0c092f6dc6704b064bfee5467def370c61f469860f"
+    },
+    {
+      "from": "ff5e98d8daf32f4d5d266d386d6e68b35341f6b74061719f0bedc807b25604ff",
+      "abi": "arm64-v8a",
+      "file": "orderat_2.2.3_arm64-v8a_from_ff5e98d8daf3.zst",
+      "size": 7412502,
+      "sha256": "fc7b30ffcfb360bb40089bd9f03e39a70679559dd214536947995d7e43edccfa"
+    },
+    {
       "from": "5ef280c8218bb3280e007bc350d5e38213641b2d7d1d8eb535ce90387a7241db",
       "abi": "arm64-v8a",
-      "file": "orderat_2.2.2_arm64-v8a_from_5ef280c8218b.zst",
-      "size": 728509,
-      "sha256": "27c0abafbe0514ac2f6b6694d5e20f6efdabbf458f372eb571a7780218a8897c"
+      "file": "orderat_2.2.3_arm64-v8a_from_5ef280c8218b.zst",
+      "size": 779568,
+      "sha256": "9d2fd09d88995087a0a8128b29e61f91506da823dbfd12393f40851b2efe6c5b"
     },
     {
       "from": "20ac6dcfc00c3c8082f21d7d2c10a4eff0ab0ff4072b007fdd253fc7f77cc8f4",
       "abi": "arm64-v8a",
-      "file": "orderat_2.2.2_arm64-v8a_from_20ac6dcfc00c.zst",
-      "size": 7422510,
-      "sha256": "23dce23b7b99758d1925db2d189b555cf808b2fa15a97de8d2e2bb1f55cb4161"
+      "file": "orderat_2.2.3_arm64-v8a_from_20ac6dcfc00c.zst",
+      "size": 7421779,
+      "sha256": "66ddde65c70843c0d078d936532ffdff4b667a47563da9ec53eebef652f3789d"
     },
     {
       "from": "34f4030e5bf4609e4c2d388f2d87c733a5a5bbdfd480b860035d6fee3f921b7a",
       "abi": "arm64-v8a",
-      "file": "orderat_2.2.2_arm64-v8a_from_34f4030e5bf4.zst",
-      "size": 1261554,
-      "sha256": "45a726e7cc1798895681e0ef2dc9c04d238c98aac82a90005b5b4a7bf7541578"
+      "file": "orderat_2.2.3_arm64-v8a_from_34f4030e5bf4.zst",
+      "size": 1261450,
+      "sha256": "144e63885664beee5c52bd12ada563ef0dc05520df9c5477122641cfdb224376"
     },
     {
       "from": "98048250c343345fff254660b1c7a108d3fede3f8156d9ea8a241b7f6db38d93",
       "abi": "arm64-v8a",
-      "file": "orderat_2.2.2_arm64-v8a_from_98048250c343.zst",
-      "size": 7507847,
-      "sha256": "48cb01e711cf61dbebd112b316acd9ce70f83cf1e455602cecf94bf0617328bd"
+      "file": "orderat_2.2.3_arm64-v8a_from_98048250c343.zst",
+      "size": 7507679,
+      "sha256": "ba3237654454f8742a81e93e6c50d5bb6c37ea65b3ba3b82489b2bf2a3cb67e8"
+    },
+    {
+      "from": "0e193351ffc10918165c19bc43eb7674f5647bc53c4b0e16b3ddb71bccdc71cd",
+      "abi": "armeabi-v7a",
+      "file": "orderat_2.2.3_armeabi-v7a_from_0e193351ffc1.zst",
+      "size": 521931,
+      "sha256": "b35dc84557beb3566ffc7af9fe889ec8d229f81655a8c5f6031b3d32ca467091"
+    },
+    {
+      "from": "ff5e98d8daf32f4d5d266d386d6e68b35341f6b74061719f0bedc807b25604ff",
+      "abi": "armeabi-v7a",
+      "file": "orderat_2.2.3_armeabi-v7a_from_ff5e98d8daf3.zst",
+      "size": 2062392,
+      "sha256": "aafcc468f8e4f3aa8b10ae650478fd998dbe00e35e6999da7844fb65ccdc5590"
     },
     {
       "from": "c83555f3d07586c6f4c4946316f24582e0454d288568f2d6ccaba2969277c4a6",
       "abi": "armeabi-v7a",
-      "file": "orderat_2.2.2_armeabi-v7a_from_c83555f3d075.zst",
-      "size": 757553,
-      "sha256": "a724a6ee484fc0d38102984c66113aff45a3d756e352c44205899853d43d32d3"
+      "file": "orderat_2.2.3_armeabi-v7a_from_c83555f3d075.zst",
+      "size": 793608,
+      "sha256": "b4dca1fd99a8a7e5497f3978f55f38d72b65bf123c91adc2f2881076eb5d71d3"
     },
     {
       "from": "20ac6dcfc00c3c8082f21d7d2c10a4eff0ab0ff4072b007fdd253fc7f77cc8f4",
       "abi": "armeabi-v7a",
-      "file": "orderat_2.2.2_armeabi-v7a_from_20ac6dcfc00c.zst",
-      "size": 2329322,
-      "sha256": "7f3f3343c9450728f36d2169f2d28939ab0667b30ae260d05595f7f9f0854a5e"
+      "file": "orderat_2.2.3_armeabi-v7a_from_20ac6dcfc00c.zst",
+      "size": 2347188,
+      "sha256": "bcf0542334b80c885e13663c26c89979f9e2f0a8344dc9009dcb02d89e6be2e8"
     },
     {
       "from": "158fe47724f25bd2371c5cfad1a546a824ebdd5d56dfce23d145b28e33e0a078",
       "abi": "armeabi-v7a",
-      "file": "orderat_2.2.2_armeabi-v7a_from_158fe47724f2.zst",
-      "size": 1316261,
-      "sha256": "70a5170fed12daf41c422e2d8f1975e5fb7cc8c3c953e3306924e7d5cf5afc87"
+      "file": "orderat_2.2.3_armeabi-v7a_from_158fe47724f2.zst",
+      "size": 1316464,
+      "sha256": "1d0fe935b2dc6629b3a14fe3e819f1eab9737560b38cdd0193fdab8c9865d9a4"
     },
     {
       "from": "98048250c343345fff254660b1c7a108d3fede3f8156d9ea8a241b7f6db38d93",
       "abi": "armeabi-v7a",
-      "file": "orderat_2.2.2_armeabi-v7a_from_98048250c343.zst",
-      "size": 3194615,
-      "sha256": "53dda0e1aaada5abc58e1b6895062a1cf1bdfd9a4004823f1c7392429c4d144c"
+      "file": "orderat_2.2.3_armeabi-v7a_from_98048250c343.zst",
+      "size": 3205925,
+      "sha256": "517e4cde895f559f8d0fdcc53fe2f0a08dc10640a61533888495f4c37eb1803f"
+    },
+    {
+      "from": "38bbf6589b92f28024986e2115dfc65169cd383599e7569a313cccd2344e5e92",
+      "abi": "x86_64",
+      "file": "orderat_2.2.3_x86_64_from_38bbf6589b92.zst",
+      "size": 501449,
+      "sha256": "f26f5788237f988e7e09d78a2f6e1994765c8320030812f5067a8311fb98a8d2"
+    },
+    {
+      "from": "ff5e98d8daf32f4d5d266d386d6e68b35341f6b74061719f0bedc807b25604ff",
+      "abi": "x86_64",
+      "file": "orderat_2.2.3_x86_64_from_ff5e98d8daf3.zst",
+      "size": 1864148,
+      "sha256": "084bb32350426b0cd7a78308c943025895bf8b4c77c81d4f44dbf4bc47627009"
     },
     {
       "from": "550adf3e252920f6254a33ad45cd3c33d72c2e059e6d518a689f8fa8b0b8f551",
       "abi": "x86_64",
-      "file": "orderat_2.2.2_x86_64_from_550adf3e2529.zst",
-      "size": 728005,
-      "sha256": "0411ab2dfdfc4bc22b3f49435f65754e08b2b4da260d39303aa40da2775694db"
+      "file": "orderat_2.2.3_x86_64_from_550adf3e2529.zst",
+      "size": 758423,
+      "sha256": "1d7f6eb7ba93540ba87b1a0fa2144714ddcacb624140f7d7ba5b7361b0615646"
     },
     {
       "from": "20ac6dcfc00c3c8082f21d7d2c10a4eff0ab0ff4072b007fdd253fc7f77cc8f4",
       "abi": "x86_64",
-      "file": "orderat_2.2.2_x86_64_from_20ac6dcfc00c.zst",
-      "size": 2090493,
-      "sha256": "0668f80afa7f300d816d4b692c7297d164ad23189e2d35e5c8322fa858c9fc26"
+      "file": "orderat_2.2.3_x86_64_from_20ac6dcfc00c.zst",
+      "size": 2121009,
+      "sha256": "a2165f962cc35f73ea404c52e3684494d1b5695f175af55a3b917ac474f92477"
     },
     {
       "from": "b757dd3f4fc1583d521fd2f0f3bc9cc3c06ac95e06c5d92825a83d41ced5e5aa",
       "abi": "x86_64",
-      "file": "orderat_2.2.2_x86_64_from_b757dd3f4fc1.zst",
-      "size": 1244027,
-      "sha256": "115e4bd363a63105f1db3de84e004cba898bd75bad7400e3a56fd2fed887c371"
+      "file": "orderat_2.2.3_x86_64_from_b757dd3f4fc1.zst",
+      "size": 1243936,
+      "sha256": "c52260b64004cf8ad1ae33bd351a5f0fc904df09d85b064d65818077d52f1080"
     },
     {
       "from": "98048250c343345fff254660b1c7a108d3fede3f8156d9ea8a241b7f6db38d93",
       "abi": "x86_64",
-      "file": "orderat_2.2.2_x86_64_from_98048250c343.zst",
-      "size": 2604692,
-      "sha256": "db4398f3438c4e8292a93f207a2772706f78ef8a51e9d58c51e84a42a01e8686"
+      "file": "orderat_2.2.3_x86_64_from_98048250c343.zst",
+      "size": 2604551,
+      "sha256": "e6632da49b5ae878ea0bf516978394b6302258a8cfcc97815e53d5afe7367820"
     }
   ]
 }

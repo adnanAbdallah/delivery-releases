@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 2.2.2** (smaller updates inside the app)
+**Latest version: 2.2.3** (smaller updates inside the app)
 
-[**⬇ Download Orderat 2.2.2 (58.0 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.2_12_28_26.apk)
+[**⬇ Download Orderat 2.2.3 (58.0 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.3_12_28_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -41,6 +41,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 2.2.3 (update test) | 28 Dec 2026 | [orderat_2.2.3_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.3_12_28_26.apk) | 7.0 and newer | 58.0 MB |
 | 2.2.2 (in-app update fixed) | 28 Dec 2026 | [orderat_2.2.2_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.2_12_28_26.apk) | 7.0 and newer | 58.0 MB |
 | 2.2.1 (version on Account) | 28 Dec 2026 | [orderat_2.2.1_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.1_12_28_26.apk) | 7.0 and newer | 58.0 MB |
 | 2.2.0 (smaller in-app updates) | 28 Dec 2026 | [orderat_2.2.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.0_12_28_26.apk) | 7.0 and newer | 57.9 MB |
@@ -61,6 +62,11 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 2.2.3 (28 Dec 2026)
+
+**A test of updating inside the app.** It only adds a "Test update 2.2.3" line at the bottom of Account, which the next
+version removes. From 2.2.2 it downloads as a patch of about 0.5 to 7 MB.
 
 ### 2.2.2 (28 Dec 2026)
 

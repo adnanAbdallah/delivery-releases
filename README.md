@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 2.0.0** (new accounts with a phone number and password)
+**Latest version: 2.1.0** (accounts with a phone number and password)
 
-[**⬇ Download Orderat 2.0.0 (57.4 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.0.0_12_28_26.apk)
+[**⬇ Download Orderat 2.1.0 (57.4 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.1.0_12_28_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -41,6 +41,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 2.1.0 (admin can delete accounts) | 28 Dec 2026 | [orderat_2.1.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.1.0_12_28_26.apk) | 7.0 and newer | 57.4 MB |
 | 2.0.0 (phone and password accounts) | 28 Dec 2026 | [orderat_2.0.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.0.0_12_28_26.apk) | 7.0 and newer | 57.4 MB |
 | 1.8.2 (required updates) | 28 Dec 2026 | [orderat_1.8.2_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.2_12_28_26.apk) | 7.0 and newer | 57.3 MB |
 | 1.8.1 (no changes) | 28 Dec 2026 | [orderat_1.8.1_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.1_12_28_26.apk) | 7.0 and newer | 57.4 MB |
@@ -57,6 +58,15 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 2.1.0 (28 Dec 2026)
+
+**What's new**
+
+- **For the admin: delete an account.** On a driver's or seller's page, suspend the account, then tap **Delete
+  account** and type DELETE to confirm. It's deleted for good, with its photos, chats and alerts. Finished orders stay.
+
+Everything else is the same as 2.0.0. It installs over earlier versions as an update.
 
 ### 2.0.0 (28 Dec 2026)
 

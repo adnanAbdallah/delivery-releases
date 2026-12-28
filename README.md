@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 1.8.2** (updates are required automatically)
+**Latest version: 2.0.0** (new accounts with a phone number and password)
 
-[**⬇ Download Orderat 1.8.2 (57.3 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.2_12_28_26.apk)
+[**⬇ Download Orderat 2.0.0 (57.4 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.0.0_12_28_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -19,8 +19,9 @@ You can also use Orderat in your phone's browser with nothing to install, includ
 1. Tap the download link above. If Chrome warns that the file can harm your device, tap **Download anyway**.
 2. Open the downloaded file. If your phone asks, allow installing apps from this source.
 3. Tap **Install**, then open the app.
-4. Choose **Seller** or **Driver**, type your name and phone number, then tap **Continue**. Your role is set the first
-   time you sign in.
+4. Tap **Create account**, choose **Seller** or **Driver**, then type your name, phone number and a password (at least
+   6 characters). Next time, tap **Sign in** with the same number and password. One number is either a seller or a
+   driver, and that can't change later. Forgot your password? Ask the admin for a new one.
 5. Drivers: when the app asks to send notifications, tap **Allow**, so you hear about new orders.
 
 If the phone shows "Unsafe app blocked" or asks to scan the app, tap **Install anyway**. This happens with apps that
@@ -31,7 +32,7 @@ aren't installed from the Play Store.
 ١. اضغط على رابط التحميل أعلاه. إذا ظهر تحذير من Chrome، اضغط **Download anyway**.
 ٢. افتح الملف بعد التحميل. إذا طلب الهاتف ذلك، اسمح بتثبيت التطبيقات من هذا المصدر.
 ٣. اضغط **Install** ثم افتح التطبيق.
-٤. اختر **Seller** (بائع) أو **Driver** (سائق)، واكتب اسمك ورقم هاتفك، ثم اضغط **Continue**. يتم تحديد دورك عند أول تسجيل دخول.
+٤. اضغط **إنشاء حساب**، واختر **بائع** أو **سائق**، ثم اكتب اسمك ورقم هاتفك وكلمة مرور (6 أحرف على الأقل). في المرة القادمة اضغط **تسجيل الدخول** بالرقم نفسه وكلمة المرور. الرقم الواحد إما بائع وإما سائق، ولا يمكن تغيير ذلك لاحقاً. نسيت كلمة المرور؟ اطلب كلمة جديدة من المسؤول.
 ٥. للسائقين: عندما يطلب التطبيق إرسال الإشعارات، اضغط **Allow** لتصلك الطلبات الجديدة.
 
 ## Releases
@@ -40,6 +41,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 2.0.0 (phone and password accounts) | 28 Dec 2026 | [orderat_2.0.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.0.0_12_28_26.apk) | 7.0 and newer | 57.4 MB |
 | 1.8.2 (required updates) | 28 Dec 2026 | [orderat_1.8.2_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.2_12_28_26.apk) | 7.0 and newer | 57.3 MB |
 | 1.8.1 (no changes) | 28 Dec 2026 | [orderat_1.8.1_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.1_12_28_26.apk) | 7.0 and newer | 57.4 MB |
 | 1.8.0 (driver's trail) | 26 Dec 2026 | [orderat_1.8.0_12_26_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.0_12_26_26.apk) | 7.0 and newer | 57.4 MB |
@@ -55,6 +57,20 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 2.0.0 (28 Dec 2026)
+
+**What's new**
+
+- **Accounts with a phone number and password.** Your phone number is your username. Tap **Create account**, choose
+  **Seller** or **Driver**, and type your name, number and a password. One number is either a seller or a driver, never
+  both.
+- **Everyone starts fresh:** accounts and orders from earlier versions were removed, so create a new account, even if
+  you had one before.
+- **Change password** under Account. Forgot it? The admin can give you a new one.
+- Google sign-in and signing in with only a phone number are gone.
+
+Earlier versions can't sign in any more and show an update screen. It installs over earlier versions as an update.
 
 ### 1.8.2 (28 Dec 2026)
 

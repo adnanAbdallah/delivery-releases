@@ -5,9 +5,9 @@ them and collect the cash.
 
 ## Download
 
-**Latest version: 2.1.0** (accounts with a phone number and password)
+**Latest version: 2.2.0** (smaller updates inside the app)
 
-[**⬇ Download Orderat 2.1.0 (57.4 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.1.0_12_28_26.apk)
+[**⬇ Download Orderat 2.2.0 (57.9 MB)**](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.0_12_28_26.apk)
 
 Works on Android 7.0 and newer, on every phone type (64-bit, 32-bit and x86_64).
 
@@ -41,6 +41,7 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 
 | Version | Built | Download | Android | Size |
 | ------- | ----- | -------- | ------- | ---- |
+| 2.2.0 (smaller in-app updates) | 28 Dec 2026 | [orderat_2.2.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.2.0_12_28_26.apk) | 7.0 and newer | 57.9 MB |
 | 2.1.0 (admin can delete accounts) | 28 Dec 2026 | [orderat_2.1.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.1.0_12_28_26.apk) | 7.0 and newer | 57.4 MB |
 | 2.0.0 (phone and password accounts) | 28 Dec 2026 | [orderat_2.0.0_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_2.0.0_12_28_26.apk) | 7.0 and newer | 57.4 MB |
 | 1.8.2 (required updates) | 28 Dec 2026 | [orderat_1.8.2_12_28_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.8.2_12_28_26.apk) | 7.0 and newer | 57.3 MB |
@@ -58,6 +59,21 @@ Files are named `orderat_<version>_<month>_<day>_<year>.apk`, after the version 
 | 1.2.0 (driver notifications) | 15 Dec 2026 | [orderat_1.2.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.2.0_12_15_26.apk) | 7.0 and newer | 50.0 MB |
 | 1.1.0 (phone sign-in) | 15 Dec 2026 | [orderat_1.1.0_12_15_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.1.0_12_15_26.apk) | 7.0 and newer | 49.7 MB |
 | 1.0.0 | 14 Dec 2026 | [orderat_1.0.0_12_14_26.apk](https://github.com/adnanAbdallah/delivery-releases/raw/main/orderat_1.0.0_12_14_26.apk) | 7.0 and newer | 49.7 MB |
+
+### 2.2.0 (28 Dec 2026)
+
+**What's new**
+
+- **Easier updates from now on.** When a new version comes out, tap **Update** and the app downloads it itself, with a
+  progress bar: usually only the small part that changed (about 1 MB), never the whole 57 MB again. No browser, no
+  Downloads folder. Android then asks you to tap **Update**.
+- The first time, Android asks once to allow Orderat to install updates: turn on **Allow from this source** and go
+  back.
+
+Install this version once from the link above, as before. Every update after it works the new way. Everything else is
+the same as 2.1.0.
+
+The `updates` folder holds the files the app downloads by itself. To install by hand, use the link above.
 
 ### 2.1.0 (28 Dec 2026)
 

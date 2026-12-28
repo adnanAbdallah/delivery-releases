@@ -1,0 +1,21 @@
+{
+  "version": "2.2.0",
+  "apks": {
+    "arm64-v8a": {
+      "file": "orderat_2.2.0_arm64-v8a.apk",
+      "size": 22024537,
+      "sha256": "34f4030e5bf4609e4c2d388f2d87c733a5a5bbdfd480b860035d6fee3f921b7a"
+    },
+    "armeabi-v7a": {
+      "file": "orderat_2.2.0_armeabi-v7a.apk",
+      "size": 20123997,
+      "sha256": "158fe47724f25bd2371c5cfad1a546a824ebdd5d56dfce23d145b28e33e0a078"
+    },
+    "x86_64": {
+      "file": "orderat_2.2.0_x86_64.apk",
+      "size": 23408699,
+      "sha256": "b757dd3f4fc1583d521fd2f0f3bc9cc3c06ac95e06c5d92825a83d41ced5e5aa"
+    }
+  },
+  "patches": []
+}
